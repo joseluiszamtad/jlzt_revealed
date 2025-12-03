@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1020775409069",
+    "project_id": "revrecflutter",
+    "storage_bucket": "revrecflutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020775409069:android:10db7384ff30795f30ad24",
+        "android_client_info": {
+          "package_name": "com.example.jlzt_revealed"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCeARNiJ9Ltptp7iR7gBKgSod8y3aBeLA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,51 @@
+name: jlzt_revealed
+description: "Proyecto Flutter inspirado en Revealed Recordings."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Base
+  cupertino_icons: ^1.0.8
+  http: ^1.2.0
+  path: ^1.8.3
+  sqflite: ^2.3.0
+
+  # 🔥 Firebase (VERSIONES COMPATIBLES)
+  firebase_core: ^3.4.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.5.0
+  firebase_messaging: ^15.2.10
+  flutter_local_notifications: ^17.0.0
+
+  # Json
+  path_provider: ^2.1.2
+  json_annotation: ^4.9.0
+  permission_handler: ^11.3.0
+
+  #Pickers
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_launcher_icons: ^0.13.1
+  build_runner: ^2.4.8
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo_revealed.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
